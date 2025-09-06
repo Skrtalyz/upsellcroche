@@ -42,15 +42,6 @@ export default function UpsellPage() {
             </p>
         </div>
         
-        <div className="mt-8">
-          <Button asChild size="lg" variant="outline">
-            <Link href="/cursos">
-              Não, obrigado. Ir para a área de membros
-              <ArrowRight className="w-5 h-5 ml-2" />
-            </Link>
-          </Button>
-        </div>
-
       </Card>
     </div>
   );
