@@ -4,6 +4,7 @@ import * as React from "react";
 import { BookOpen, PlayCircle, Menu, CheckCircle, ArrowRight, Home, KeyRound } from "lucide-react";
 
 import { courseData, type Lesson, type Module } from "@/data/course";
+import { successKeyItems } from "@/data/success-keys";
 import { cn } from "@/lib/utils";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { Button } from "@/components/ui/button";
@@ -13,7 +14,7 @@ import { ScrollArea } from "@/components/ui/scroll-area";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { Skeleton } from "@/components/ui/skeleton";
 import { YarnIcon } from "@/components/icons";
-import { SuccessKeys, SuccessKeyCard, successKeyItems } from "@/components/success-keys";
+import { SuccessKeys, SuccessKeyCard } from "@/components/success-keys";
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from "@/components/ui/carousel";
 import { Separator } from "@/components/ui/separator";
 
